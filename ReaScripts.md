@@ -25,15 +25,16 @@ Add following repositories before installing any Scripts
 
 | Repository | Package | Notes | Mapping |
 | --- | --- | --- | --- |
+| ACendan Scripts | ACendan Lua Utilities | Script | **Key: `Ctrl+D`** **`Toolbar 1`** |
 | ACendan Scripts | Reaper Blog Smart Duplicate | Action (Utility) | **Key: `Ctrl+D`** **`Toolbar 1`** |
 | AEHAZE Scripts | RKES | Extension | **Key: `Alt+B`** **`Main toolbar`** |
 | AEHAZE Scripts | Stretch selected media items by x0.5 | Script | **`Toolbar 1`** |
 | AEHAZE Scripts | Stretch selected media items by x2 | Script | **`Toolbar 1`** |
 | BirdBird ReaScript Testing | Item Modifiers | Script | **`Toolbar 1`** |
-| DSG ReaScripts | DSG_Cartridge create track from Media Item | Action (Items Editing) | **`Key: `Ctrl+Alt+C`** |
+| DSG ReaScripts | DSG_Cartridge create track from Media Item | Action (Items Editing) | **Key: `Ctrl+Alt+C`** |
 | MPL | LearnEditor | Script | **`Main toolbar`** |
 | MPL | Modulation | Script | **`Main toolbar`** |
-| MPL | RS5k manager | FX specific | **`Key: `Shift+D`** |
+| MPL | RS5k manager | FX specific | **Key: `Shift+D`** |
 | MPL | Stretch seletected MIDI notes positions by x0.5 | MIDI Editor | **`MIDI piano roll toolbar`** |
 | MPL | Stretch seletected MIDI notes positions by x2 | MIDI Editor | **`MIDI piano roll toolbar`** |
 | ReaTeam Extensions | ReaImGui: ReaScript binding for Dear ImGui | API | - |
