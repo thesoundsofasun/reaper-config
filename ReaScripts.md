@@ -25,7 +25,7 @@ Add following repositories before installing any Scripts
 
 | Repository | Package | Notes | Mapping |
 | --- | --- | --- | --- |
-| ACendan Scripts | ACendan Lua Utilities | Script | **Key: `Ctrl+D`** **`Toolbar 1`** |
+| ACendan Scripts | ACendan Lua Utilities | Script | - |
 | ACendan Scripts | Reaper Blog Smart Duplicate | Action (Utility) | **Key: `Ctrl+D`** **`Toolbar 1`** |
 | AEHAZE Scripts | RKES | Extension | **Key: `Alt+B`** **`Main toolbar`** |
 | AEHAZE Scripts | Stretch selected media items by x0.5 | Script | **`Toolbar 1`** |
