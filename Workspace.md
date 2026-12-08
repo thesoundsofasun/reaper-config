@@ -13,11 +13,11 @@ Use the **Options** menu or right-click the specific panels to apply these visua
 ### Docking Positions in REAPER
 | Window Type | Window/Toolbar | Docking Position |
 | --- | --- | --- |
-| Standard Windows | Media Explorer | **Right of main window** |
-| --- | Mixer | **Bottom of main window** |
-| Toolbars | Toolbar 1 | **Top of main window** |
-| Transport Bar | --- | **Top of main window** |
-| MIDI Editor | Piano Roll | **Bottom of main window** |
+| **Standard Windows** | Media Explorer | `Right of main window` |
+| --- | Mixer | `Bottom of main window` |
+| **Toolbars** | Toolbar 1 | `Top of main window` |
+| **Transport Bar** | --- | `Top of main window` (Center transport controls) |
+| **MIDI Editor** | Piano Roll | `Bottom of main window` |
 
 ## Themes & Theme Adjuster
 *   **Installation steps:**
