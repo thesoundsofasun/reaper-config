@@ -10,7 +10,7 @@ Use the **Options** menu or right-click the specific panels to apply these visua
 - Options: Show sends in TCP (when size permits): **On**
 - Options: Show all takes (when room): **Off** *(Disable this option)*
 
-### Available Docking Positions in REAPER
+### Docking Positions in REAPER
 | Window Type | Window/Toolbar | Docking Position |
 | --- | --- | --- |
 | Standard Windows | Media Explorer | **Right of main window** |
