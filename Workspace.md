@@ -10,6 +10,15 @@ Use the **Options** menu or right-click the specific panels to apply these visua
 - Options: Show sends in TCP (when size permits): **On**
 - Options: Show all takes (when room): **Off** *(Disable this option)*
 
+### Available Docking Positions in REAPER
+| Window Type | Window/Toolbar | Docking Position |
+| --- | --- | --- |
+| Standard Windows | Media Explorer | **Right of main window** |
+| --- | Mixer | **Bottom of main window** |
+| Toolbars | Toolbar 1 | **Top of main window** |
+| Transport Bar | --- | **Top of main window** |
+| MIDI Editor | Piano Roll | **Bottom of main window** |
+
 ## Themes & Theme Adjuster
 *   **Installation steps:**
      - Download [Reapertips Theme](https://reapertips.com/products/reapertips-theme) and [AEHAZE Theme Tweaks](https://github.com/thesoundsofasun/reaper-config/blob/main/REAPER/ColorThemes/AEHAZE%20Theme%20Tweaks.zip)
