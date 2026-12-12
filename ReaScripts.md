@@ -45,6 +45,7 @@ Add following repositories before installing any Scripts
 | ReaTeam JSFX | LFO (Snjuk2) | Effect | - |
 | RobU Scripts | RobU - MIDI Ex Machina.lua | 1.3.6 | **`MIDI piano roll toolbar`** |
 | Saike Tools | Saike 4-pole BandSplitter | Effect | - |
+| Sexan_Scripts | Sexan ParaNormal FX Router | Script | - |
 | Sexan_Scripts | Sexan FX Browser parser V7 | Script | - |
 | Sexan_Scripts | Sexan ImGui FileManager | Script | - |
 | Suzuki Scripts | lewloiwc's Splitter Suite | Effect | - |
