@@ -39,7 +39,7 @@ Open **Options → Preferences**. Follow the headings in the left-hand tree. Eac
 - Glued items **Off**
 
 ### Audio
-
+- Close audio device when stopped and application is inactive **Off** 
 - Warn when enabled MIDI devices are not present **Off**
 - Show non-standard stereo channel pairs (i.e. Input 2/Input 3 etc) **Off**
 
