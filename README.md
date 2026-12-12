@@ -88,6 +88,9 @@ The available controls depend on **Audio system:**. The snapshots establish thes
 - Default pitch envelope range: **12 semitones**
 - Prevent mouse edits of single envelope points from moving past other envelope points **Off**
 
+### Editing Behavior → Automation
+- When recording automation and stopped **Do not add additional points**
+
 ### Editing Behavior → Automation Items
 
 - Editing baseline/amplitude in properties dialog affects pooled copies **On**
