@@ -138,8 +138,9 @@ Open **Options → Customize menus/toolbars**. Select the target toolbar from th
 | **19** | *Leave* | Quantize | Quantize... | `toolbar_quant.png` and `toolbar_quant_off.png` |
 | **20** | **Add** | Duplicate | Edit: Duplicate events within time selection | **Text double-wide icon: `Duplicate`** |
 | **21** | **Add** | Humanize | Humanize notes... | **Text double-wide icon: `Humanize`** |
-| **22** | **Add** | Legato | Set note ends to start of next note (legato) | **Text double-wide icon: `Legato`** |
-| **23** | **Add** | /2 | Script: mpl_Stretch selected MIDI notes positions by x0.5.lua | **Text icon: `/2`** |
-| **24** | **Add** | x2 | Script: mpl_Stretch selected MIDI notes positions by x2.lua | **Text icon: `/2`** |
-| **25** | **Add** | -------- | -------- |  |
-| **26** | *Leave* | Dock editor | Options: Toggle window docking | `toolbar_dock.png` and `toolbar_dock_off.png` |
+| **22** | **Add** | Generate | Script: RobU - MIDI Ex Machina.lua | **Text double-wide icon: `Generate`** |
+| **23** | **Add** | Legato | Set note ends to start of next note (legato) | **Text double-wide icon: `Legato`** |
+| **24** | **Add** | /2 | Script: mpl_Stretch selected MIDI notes positions by x0.5.lua | **Text icon: `/2`** |
+| **25** | **Add** | x2 | Script: mpl_Stretch selected MIDI notes positions by x2.lua | **Text icon: `/2`** |
+| **26** | **Add** | -------- | -------- |  |
+| **27** | *Leave* | Dock editor | Options: Toggle window docking | `toolbar_dock.png` and `toolbar_dock_off.png` |
