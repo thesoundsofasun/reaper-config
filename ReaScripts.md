@@ -17,6 +17,7 @@ Add following repositories before installing any Scripts
 | AEHAZE Scripts | https://github.com/thesoundsofasun/reaper-scripts/raw/master/index.xml |
 | BirdBird ReaScript Testing | https://raw.githubusercontent.com/Bird-Bird/ReaScript_Testing/main/index.xml |
 | DSG ReaScripts | https://github.com/Sakhnovkrg/DSG_ReaScripts/raw/master/index.xml |
+| FeedTheCat | https://raw.githubusercontent.com/iliaspoulakis/Reaper-Tools/master/index.xml |
 | FTC Tools | https://raw.githubusercontent.com/iliaspoulakis/Reaper-Tools/master/index.xml |
 | RobU Scripts | https://github.com/RobU23/ReaScripts/raw/master/index.xml |
 | Saike Tools | https://raw.githubusercontent.com/JoepVanlier/JSFX/master/index.xml |
@@ -32,11 +33,14 @@ Add following repositories before installing any Scripts
 | AEHAZE Scripts | Stretch selected media items by x2 | Script | **`Toolbar 1`** |
 | BirdBird ReaScript Testing | Item Modifiers | Script | **`Toolbar 1`** |
 | DSG ReaScripts | DSG_Cartridge create track from Media Item | Action (Items Editing) | **Key: `Ctrl+Alt+C`** |
+| FeedTheCat | Adaptive grid.lua | Script | - |
+| FeedTheCat | Gridbox.lua | Script | - |
 | MPL | LearnEditor | Script | **`Main toolbar`** |
 | MPL | Modulation | Script | **`Main toolbar`** |
 | MPL | RS5k manager | FX specific | **Key: `Shift+D`** |
 | MPL | Stretch seletected MIDI notes positions by x0.5 | MIDI Editor | **`MIDI piano roll toolbar`** |
 | MPL | Stretch seletected MIDI notes positions by x2 | MIDI Editor | **`MIDI piano roll toolbar`** |
+| ReaTeam Extensions | js_ReaScriptAPI: API functions for ReaScripts | API | - |
 | ReaTeam Extensions | ReaImGui: ReaScript binding for Dear ImGui | API | - |
 | RobU Scripts | RobU - MIDI Ex Machina.lua | 1.3.6 | **`none`** |
 | --- | js_ReaScriptAPI.ext | 1.310 |
