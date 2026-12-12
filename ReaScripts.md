@@ -33,8 +33,8 @@ Add following repositories before installing any Scripts
 | AEHAZE Scripts | Stretch selected media items by x2 | Script | **`Toolbar 1`** |
 | BirdBird ReaScript Testing | Item Modifiers | Script | **`Toolbar 1`** |
 | DSG ReaScripts | DSG_Cartridge create track from Media Item | Action (Items Editing) | **Key: `Ctrl+Alt+C`** |
-| FeedTheCat | Adaptive grid.lua | Script | - |
-| FeedTheCat | Gridbox.lua | Script | - |
+| FeedTheCat | Adaptive grid.lua | Script(part of Gridbox) | - |
+| FeedTheCat | Gridbox.lua | Script | State:**On** in Actions |
 | MPL | LearnEditor | Script | **`Main toolbar`** |
 | MPL | Modulation | Script | **`Main toolbar`** |
 | MPL | RS5k manager | FX specific | **Key: `Shift+D`** |
@@ -42,8 +42,7 @@ Add following repositories before installing any Scripts
 | MPL | Stretch seletected MIDI notes positions by x2 | MIDI Editor | **`MIDI piano roll toolbar`** |
 | ReaTeam Extensions | js_ReaScriptAPI: API functions for ReaScripts | API | - |
 | ReaTeam Extensions | ReaImGui: ReaScript binding for Dear ImGui | API | - |
-| RobU Scripts | RobU - MIDI Ex Machina.lua | 1.3.6 | **`none`** |
-| --- | js_ReaScriptAPI.ext | 1.310 |
+| RobU Scripts | RobU - MIDI Ex Machina.lua | 1.3.6 | **`MIDI piano roll toolbar`** |
 
 ## Actions and windows supplied by extensions
 
