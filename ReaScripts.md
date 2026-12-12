@@ -34,18 +34,19 @@ Add following repositories before installing any Scripts
 | BirdBird ReaScript Testing | Item Modifiers | Script | **`Toolbar 1`** |
 | DSG ReaScripts | DSG_Cartridge create track from Media Item | Action (Items Editing) | **Key: `Ctrl+Alt+C`** |
 | FeedTheCat | Adaptive grid.lua | Script(part of Gridbox) | - |
-| FeedTheCat | Gridbox.lua | Script | State:**On** in Actions |
+| FeedTheCat | Gridbox.lua | Script | State: **On** in Actions |
+| FeedTheCat | Lil Chordbox.lua | Script | State: **On** in Actions (MIDI Editor) |
 | MPL | LearnEditor | Script | **`Main toolbar`** |
 | MPL | Modulation | Script | **`Main toolbar`** |
 | MPL | RS5k manager | FX specific | **Key: `Shift+D`** |
-| MPL | Stretch seletected MIDI notes positions by x0.5 | MIDI Editor | **`MIDI piano roll toolbar`** |
-| MPL | Stretch seletected MIDI notes positions by x2 | MIDI Editor | **`MIDI piano roll toolbar`** |
+| MPL | Stretch selected MIDI notes positions by x0.5 | MIDI Editor | **`MIDI piano roll toolbar`** |
+| MPL | Stretch selected MIDI notes positions by x2 | MIDI Editor | **`MIDI piano roll toolbar`** |
 | ReaTeam Extensions | js_ReaScriptAPI: API functions for ReaScripts | API | - |
 | ReaTeam Extensions | ReaImGui: ReaScript binding for Dear ImGui | API | - |
 | ReaTeam JSFX | LFO (Snjuk2) | Effect | - |
 | RobU Scripts | RobU - MIDI Ex Machina.lua | 1.3.6 | **`MIDI piano roll toolbar`** |
 | Saike Tools | Saike 4-pole BandSplitter | Effect | - |
-| Sexan_Scripts | Sexan ParaNormal FX Router | Script | **`Toolbar 1`** |
+| Sexan_Scripts | Sexan ParaNormal FX Router | Script | **`Main toolbar`** |
 | Sexan_Scripts | Sexan FX Browser parser V7 | Script | - |
 | Sexan_Scripts | Sexan ImGui FileManager | Script | - |
 | Suzuki Scripts | lewloiwc's Splitter Suite | Effect | - |
