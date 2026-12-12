@@ -42,10 +42,12 @@ Add following repositories before installing any Scripts
 | MPL | Stretch seletected MIDI notes positions by x2 | MIDI Editor | **`MIDI piano roll toolbar`** |
 | ReaTeam Extensions | js_ReaScriptAPI: API functions for ReaScripts | API | - |
 | ReaTeam Extensions | ReaImGui: ReaScript binding for Dear ImGui | API | - |
-| Suzuki Scripts | lewloiwc's Splitter Suite | Effect | - |
 | ReaTeam JSFX | LFO (Snjuk2) | Effect | - |
-| Saike Tools | Saike 4-pole BandSplitter | Effect | - |
 | RobU Scripts | RobU - MIDI Ex Machina.lua | 1.3.6 | **`MIDI piano roll toolbar`** |
+| Saike Tools | Saike 4-pole BandSplitter | Effect | - |
+| Sexan_Scripts | Sexan FX Browser parser V7 | Script | - |
+| Sexan_Scripts | Sexan ImGui FileManager | Script | - |
+| Suzuki Scripts | lewloiwc's Splitter Suite | Effect | - |
 
 ## Actions and windows supplied by extensions
 
