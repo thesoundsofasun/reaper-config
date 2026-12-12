@@ -96,8 +96,9 @@ Open **Options → Customize menus/toolbars**. Select the target toolbar from th
 | **13** | **Add** | Envelope: Toggle show all active envelopes for all tracks | Envelope: Toggle show all active envelopes for all tracks (MIDI CC relative/mousewheel) | `toolbar_envelope_show.png` |
 | **14** | **Add** | Script: mpl_LearnEditor.lua | Script: mpl_LearnEditor.lua | `toolbar_knob_parameter_visible_show.png` |
 | **15** | **Add** | Script: mpl_ModulationEditor.lua | Script: mpl_ModulationEditor.lua | `RTH_Shape_Sine.png` |
-| **16** | **Add** | -------- | -------- |  |
-| **17** | **Add** | RKES: Toggle Virtual MIDI Keyboard | RKES: Toggle Virtual MIDI Keyboard | `toolbar_misc_keyboard.png` |
+| **16** | **Add** | Script: Sexan_ParaNormal_FX_Router.lua | Script: Sexan_ParaNormal_FX_Router.lua | `toolbar_window_tab_routing_matrix.png` |
+| **17** | **Add** | -------- | -------- |  |
+| **18** | **Add** | RKES: Toggle Virtual MIDI Keyboard | RKES: Toggle Virtual MIDI Keyboard | `toolbar_misc_keyboard.png` |
 
 ## Floating toolbar 1 (Toolbar 1)
 | Order Position | Change | Toolbar Entries | Action | Icon |
