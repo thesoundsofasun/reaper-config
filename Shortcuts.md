@@ -4,6 +4,12 @@ Open **Actions → Show action list** and choose the section shown below. For **
 
 ## Main
 
+### Options
+
+| Change | Shortcut | Action |
+| --- | --- | --- |
+| Add | `on` | Options: Show FX inserts in TCP (when size permits) |
+
 ### Wheel
 
 | Change | Shortcut | Action |
