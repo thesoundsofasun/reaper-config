@@ -13,15 +13,15 @@ Add following repositories before installing any Scripts
 
 | Repository | URL |
 | --- | --- |
+| ACendan Scripts | https://acendan.github.io/reascripts/index.xml |
 | AEHAZE Scripts | https://github.com/thesoundsofasun/reaper-scripts/raw/master/index.xml |
 | BirdBird ReaScript Testing | https://raw.githubusercontent.com/Bird-Bird/ReaScript_Testing/main/index.xml |
-| Sexan_Scripts | https://github.com/GoranKovac/ReaScripts/raw/master/index.xml |
-| Saike Tools | https://raw.githubusercontent.com/JoepVanlier/JSFX/master/index.xml |
-| Suzuki Scripts | https://github.com/Suzuki-Re/Suzuki-Scripts/raw/master/index.xml |
-| RobU Scripts | https://github.com/RobU23/ReaScripts/raw/master/index.xml |
 | DSG ReaScripts | https://github.com/Sakhnovkrg/DSG_ReaScripts/raw/master/index.xml |
 | FTC Tools | https://raw.githubusercontent.com/iliaspoulakis/Reaper-Tools/master/index.xml |
-| ACendan Scripts | https://acendan.github.io/reascripts/index.xml |
+| RobU Scripts | https://github.com/RobU23/ReaScripts/raw/master/index.xml |
+| Saike Tools | https://raw.githubusercontent.com/JoepVanlier/JSFX/master/index.xml |
+| Sexan_Scripts | https://github.com/GoranKovac/ReaScripts/raw/master/index.xml |
+| Suzuki Scripts | https://github.com/Suzuki-Re/Suzuki-Scripts/raw/master/index.xml |
 
 | Repository | Package | Notes | Mapping |
 | --- | --- | --- | --- |
