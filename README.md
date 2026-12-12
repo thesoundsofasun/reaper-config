@@ -80,6 +80,9 @@ The available controls depend on **Audio system:**. The snapshots establish thes
 - Vertical zoom center: **Track under mouse**
 - Horizontal zoom center: **Mouse cursor**
 
+### Editing Behavior
+- Move edit cursor on: Time selection change **On**
+
 ### Editing Behavior → Envelope Display
 
 - Default pitch envelope range: **12 semitones**
