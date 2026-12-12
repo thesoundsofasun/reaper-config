@@ -63,6 +63,7 @@ Open **Actions → Show action list** and choose the section shown below. For **
 | Change | Shortcut | Action | State |
 | --- | --- | --- | --- |
 | Add | Alt+0 | View: Show note names on notes | **on** |
+| Add | - | Script: Lil Chordbox.lua | **on** |
 
 
 ### Wheel
