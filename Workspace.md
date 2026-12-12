@@ -38,6 +38,10 @@ Use the **Options** menu or right-click the specific panels to apply these visua
 *    **Options → Themes → Theme Adjuster / Color Controls**. 
      - Color Controls
         - Shadows: **-15**
+*   **[Neptune VI Theme](https://forums.cockos.com/showthread.php?t=265896):**
+*    **Options → Themes → Theme Adjuster / Color Controls**. 
+     - Color Controls
+        - Shadows: **-15**
 ---
 
 ## Customize menus/toolbars
