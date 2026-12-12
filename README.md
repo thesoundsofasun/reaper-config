@@ -109,6 +109,9 @@ The available controls depend on **Audio system:**. The snapshots establish thes
 
 - Default shape for CC segments: **Bezier**
 
+### Media → MIDI
+- MIDI octave name display offset **-1**
+
 ### Plug-ins
 
 **Automatically resize FX windows:**
