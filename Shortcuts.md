@@ -11,6 +11,8 @@ Open **Actions → Show action list** and choose the section shown below. For **
 | Add | - | Options: Show FX inserts in TCP (when size permits) | **on** |
 | Add | - | Options: Show sends in TCP (when size permits) | **on** |
 | Add | - | Script: Gridbox.lua | **on** |
+| Add | - | Script: RKES: Toggle focus independent Space key Play/stop.lua | **on** |
+| Add | - | Script: RKES: Toggle VKB (Ableton) layout | **on** |
 
 ### Wheel
 
