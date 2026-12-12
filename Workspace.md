@@ -46,6 +46,7 @@ Use the **Options** menu or right-click the specific panels to apply these visua
        - TCP: Send column limit: **1**
      - TCP-FX,PARAMETERS & SENDS
        - TCP: Separate sends list: **On**
+       - TCP: Move FX/IO buttons to the side
        - TCP: FX width: **100**
        - TCP: Send width: **75**
      - TCP-BEHAVIOUR AND SIZES
