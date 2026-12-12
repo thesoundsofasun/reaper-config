@@ -23,8 +23,8 @@ Use the **Options** menu or right-click the specific panels to apply these visua
 *   **Default Theme:**
 *    **Options → Themes → Theme Adjuster / Color Controls**. 
      - Color Controls
-        - Shadows: **-15**
-        - Tint: **35°**
+       - Shadows: **-15**
+       - Tint: **35°**
 *   **Reapertips Theme:**
 *   **Installation steps:**
      - Download [Reapertips Theme](https://reapertips.com/products/reapertips-theme) and [AEHAZE Theme Tweaks](https://github.com/thesoundsofasun/reaper-config/blob/main/REAPER/ColorThemes/AEHAZE%20Theme%20Tweaks.zip)
@@ -37,11 +37,24 @@ Use the **Options** menu or right-click the specific panels to apply these visua
 
 *    **Options → Themes → Theme Adjuster / Color Controls**. 
      - Color Controls
-        - Shadows: **-15**
+       - Shadows: **-15**
+
+*    **Actions → Script: Default_7.0_theme_adjuster.lua**.
+     - TCP-PANEL COLORS
+       - TCP: Show FX list on the side: **On**
+       - TCP: FX column limit: **1**
+       - TCP: Send column limit: **1**
+     - TCP-FX,PARAMETERS & SENDS
+       - TCP: Separate sends list: **On**
+       - TCP: FX width: **100**
+       - TCP: Send width: **75**
+     - TCP-BEHAVIOUR AND SIZES
+       - TCP: Show folder label indicator: **On**
+        
 *   **[Neptune VI Theme](https://forums.cockos.com/showthread.php?t=265896):**
 *    **Options → Themes → Theme Adjuster / Color Controls**. 
      - Color Controls
-        - Shadows: **-15**
+       - Shadows: **-15**
 ---
 
 ## Customize menus/toolbars
