@@ -103,8 +103,8 @@ The available controls depend on **Audio system:**. The snapshots establish thes
 
 - Arrange view → middle drag → Default → **Hand scroll**
 - Arrange view → middle drag → Shift → **Jog audio**
+- Media item edge → left drag → Limit edge edits to source media for unlooped media items: **On**
 - Media item edge → double click → Default → **Item properties: Loop item source**
-
 ### Editing Behavior → MIDI Editor
 
 - Default shape for CC segments: **Bezier**
