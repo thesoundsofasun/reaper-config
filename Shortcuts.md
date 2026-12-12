@@ -9,6 +9,7 @@ Open **Actions → Show action list** and choose the section shown below. For **
 | Change | Shortcut | Action |
 | --- | --- | --- |
 | Add | **on** | Options: Show FX inserts in TCP (when size permits) |
+| Add | **on** | Options: Show sends in TCP (when size permits) |
 
 ### Wheel
 
@@ -57,7 +58,7 @@ Open **Actions → Show action list** and choose the section shown below. For **
 
 ### View
 | Change | Shortcut | Action | State |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | Add | Alt+0 | View: Show note names on notes | **on** |
 
 
