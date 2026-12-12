@@ -47,7 +47,7 @@ Use the **Options** menu or right-click the specific panels to apply these visua
      - TCP-FX,PARAMETERS & SENDS
        - TCP: Separate sends list: **On**
        - TCP: Move FX/IO buttons to the side
-       - TCP: FX width: **100**
+       - TCP: FX width: **75**
        - TCP: Send width: **75**
      - TCP-BEHAVIOUR AND SIZES
        - TCP: Show folder label indicator: **On**
