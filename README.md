@@ -101,7 +101,6 @@ The available controls depend on **Audio system:**. The snapshots establish thes
 - Arrange view → middle drag → Default → **Hand scroll**
 - Arrange view → middle drag → Shift → **Jog audio**
 - Media item edge → double click → Default → **Item properties: Loop item source**
-- MIDI piano roll → left click → Default → **Insert note**
 
 ### Editing Behavior → MIDI Editor
 
