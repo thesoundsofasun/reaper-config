@@ -20,6 +20,12 @@ Use the **Options** menu or right-click the specific panels to apply these visua
 | **MIDI Editor** | Piano Roll | `Bottom of main window` |
 
 ## Themes & Theme Adjuster
+*   **Default Theme:**
+*    **Options → Themes → Theme Adjuster / Color Controls**. 
+     - Color Controls
+        - Shadows: **-15**
+        - Tint: **35°**
+*   **Reapertips Theme:**
 *   **Installation steps:**
      - Download [Reapertips Theme](https://reapertips.com/products/reapertips-theme) and [AEHAZE Theme Tweaks](https://github.com/thesoundsofasun/reaper-config/blob/main/REAPER/ColorThemes/AEHAZE%20Theme%20Tweaks.zip)
      - Extract `Reapertips Theme.ReaperThemeZip` theme archive
@@ -31,7 +37,7 @@ Use the **Options** menu or right-click the specific panels to apply these visua
 
 *    **Options → Themes → Theme Adjuster / Color Controls**. 
      - Color Controls
-        - Tint: **-15**
+        - Shadows: **-15**
 ---
 
 ## Customize menus/toolbars
