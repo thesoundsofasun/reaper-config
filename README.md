@@ -117,6 +117,7 @@ The available controls depend on **Audio system:**. The snapshots establish thes
 
 ### Options
 - Automatically scroll view during playback **Off**
+- Show all takes (when room) **Off**
 - Trim content behind media items when editing **On**
 
 #### Transport (right click menu)
