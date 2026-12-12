@@ -7,7 +7,7 @@ Open **Actions → Show action list** and choose the section shown below. For **
 ### Options
 
 | Change | Shortcut | Action | State |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | Add | - | Options: Show FX inserts in TCP (when size permits) | **on** |
 | Add | - | Options: Show sends in TCP (when size permits) | **on** |
 | Add | - | Script: Gridbox.lua | **on** |
