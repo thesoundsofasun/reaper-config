@@ -114,20 +114,18 @@ The available controls depend on **Audio system:**. The snapshots establish thes
 ## Main window and MIDI editor
 
 ### Options
-
 - Automatically scroll view during playback **Off**
 - Trim content behind media items when editing **On**
 
 #### Transport (right click menu)
 
-Right-click the transport. Set **Center transport controls** to **On**.
+- Center transport controls **On**.
 
 #### MIDI editor → Options
-
-Open a MIDI item. Set **Automatically correct overlapping notes** to **On**.
+- Automatically correct overlapping notes to **On**.
 
 #### Mixer (right click menu)
-- Show multiple rows of tracks when size permits **Off**
+- Show multiple rows of tracks (when size permits) **Off**
 
 ## Other saved settings
 
